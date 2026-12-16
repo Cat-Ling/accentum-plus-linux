@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 256 256">
+  <defs>
+    <clipPath id="symClip">
+      <rect x="24" y="24" width="208" height="208" rx="36"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(-14, -14) scale(1.11)" clip-path="url(#symClip)" fill="#bebebe">
+    <path d="M 46 72 A 26 26 0 0 1 72 46 L 160 46 C 155 72 141 91 120 105 C 97 120 79 132 69 158 C 64 170 56 177 46 181 Z"/>
+    <path d="M 210 184 A 26 26 0 0 1 184 210 L 96 210 C 101 184 115 165 136 151 C 159 136 177 124 187 98 C 192 86 200 79 210 75 Z"/>
+  </g>
+  <g stroke="#bebebe" stroke-width="22" stroke-linecap="round">
+    <line x1="184" y1="48" x2="224" y2="48"/>
+    <line x1="204" y1="28" x2="204" y2="68"/>
+  </g>
+  <circle cx="48" cy="208" r="13" fill="#bebebe"/>
+</svg>

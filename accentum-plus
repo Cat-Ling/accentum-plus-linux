@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""Entrypoint launcher for ACCENTUM Plus desktop app and CLI."""
+
+from pathlib import Path
+import sys
+
+_ROOT = Path(__file__).resolve().parent
+if (_ROOT / "accentum_plus").is_dir():
+    sys.path.insert(0, str(_ROOT))
+
+from accentum_plus.cli import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())

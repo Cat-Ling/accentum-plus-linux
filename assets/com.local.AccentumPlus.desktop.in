@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=ACCENTUM Plus
+GenericName=Headphone Controller
+Comment=Battery monitor, noise control, and EQ for Sennheiser ACCENTUM Plus
+Exec=@EXEC@
+Icon=accentum-plus
+Terminal=false
+Categories=AudioVideo;Audio;Settings;HardwareSettings;
+Keywords=Sennheiser;ACCENTUM;Headphones;Bluetooth;EQ;ANC;
+StartupNotify=true
+StartupWMClass=com.local.AccentumPlus
+Actions=Minimized;
+
+[Desktop Action Minimized]
+Name=Start Minimized in Tray
+Exec=@EXEC@ gui --minimized

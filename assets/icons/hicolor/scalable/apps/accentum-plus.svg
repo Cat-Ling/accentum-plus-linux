@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="casingGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#262B35"/>
+      <stop offset="100%" stop-color="#111419"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F8FA"/>
+      <stop offset="100%" stop-color="#DFE4EC"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="46" y="46" width="164" height="164" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#casingGrad)" stroke="#353D4D" stroke-width="2"/>
+  <rect x="42" y="42" width="172" height="172" rx="30" fill="#080A0F" fill-opacity="0.45"/>
+
+  <g clip-path="url(#frameClip)">
+    <path d="M 46 72 A 26 26 0 0 1 72 46 L 160 46 C 155 72 141 91 120 105 C 97 120 79 132 69 158 C 64 170 56 177 46 181 Z" fill="url(#waveGrad)"/>
+    <path d="M 210 184 A 26 26 0 0 1 184 210 L 96 210 C 101 184 115 165 136 151 C 159 136 177 124 187 98 C 192 86 200 79 210 75 Z" fill="url(#waveGrad)"/>
+    <path d="M 86 159 C 97 139 111 130 128 119 C 145 108 159 99 170 79 L 175 83 C 163 105 148 115 131 126 C 114 137 101 146 91 164 Z" fill="#8B96A8" fill-opacity="0.28"/>
+  </g>
+
+  <g stroke="#E08A3C" stroke-width="6.2" stroke-linecap="round">
+    <line x1="182.5" y1="61" x2="205.5" y2="61"/>
+    <line x1="194" y1="49.5" x2="194" y2="72.5"/>
+  </g>
+  <circle cx="62" cy="195" r="5.8" fill="#E08A3C"/>
+</svg>

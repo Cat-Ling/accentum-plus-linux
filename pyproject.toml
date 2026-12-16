@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "accentum-plus"
+version = "0.1.0"
+description = "Linux desktop, GNOME tray, and CLI controller for Sennheiser ACCENTUM Plus"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Environment :: X11 Applications :: GTK",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+
+[project.urls]
+Homepage = "https://github.com/Cat-Ling/accentum-plus-linux"
+Repository = "https://github.com/Cat-Ling/accentum-plus-linux"
+
+[project.scripts]
+accentum-plus = "accentum_plus.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["accentum_plus*"]
